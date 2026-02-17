@@ -1,0 +1,44 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+.cache/
+.pytest_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local config
+*.env
+*.ini
+*.cfg
+*.toml
+.envrc
+.env.*
+
+# Logs
+*.log
+
+# ---- Conda / Virtual Environments ----
+# If using a conda environment located in the project folder
+env/
+.venv/
+venv/
+conda-env/
+*.conda
+*.yaml
+
+# Conda build artifacts
+conda-bld/
