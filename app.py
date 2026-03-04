@@ -3,7 +3,8 @@ from flask_cors import CORS
 from config import Config
 from database.db import db
 from routes.auth_routes import auth_bp
-from extensions import bcrypt
+from extensions import bcrypt, jwt
+
 
 app = Flask(__name__)
 
@@ -13,6 +14,7 @@ app.config.from_object(Config)
 
 db.init_app(app)
 bcrypt.init_app(app)
+jwt.init_app(app)
 # register routes
 app.register_blueprint(auth_bp, url_prefix="/")
 
