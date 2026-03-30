@@ -38,7 +38,6 @@ env/
 venv/
 conda-env/
 *.conda
-*.yaml
 
 # Conda build artifacts
 conda-bld/
